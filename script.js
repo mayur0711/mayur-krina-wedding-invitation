@@ -15,9 +15,9 @@
     { name: "Reception", img: "img/reception.webp", wash: "img/wash-lavender.webp", day: "Thursday", date: "17th December", short: "17 Dec", time: "7:00 PM", venue: "Turquoise Banquet, Ravaya", dress: "Black tie, Indian formal", sw: ["#3D3957", "#B08A45"], alt: "Watercolour of the couple dancing under chandeliers framed by wisteria and pearls" }
   ];
   const STORY = [
-    { img: "img/story1.webp", cap: "We found our home", when: "San Jose · 2019", pos: "50% 62%" },
-    { img: "img/story2.webp", cap: "Walking towards forever", when: "Los Angeles · 2021", pos: "50% 45%" },
-    { img: "img/story3.webp", cap: "She said yes", when: "Dubai · 2025", pos: "50% 60%" },
+    { img: "img/story1.webp", cap: "We found our home", when: "San Jose · 2019", pos: "50% 50%" },
+    { img: "img/story2.webp", cap: "Walking towards forever", when: "Los Angeles · 2021", pos: "50% 50%" },
+    { img: "img/story3.webp", cap: "She said yes", when: "Dubai · 2025", pos: "50% 50%" },
     { img: "img/story4.webp", cap: "From adventures to forever", when: "Goa · 2026", pos: "50% 50%" }
   ];
 
